@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html> 
+<head>
+ <title>Change Background Color</title>
+<style>
+    body {
+        text-align: center;
+        font-family: Arial, sans-serif;
+    }
+
+    button {
+        padding: 12px 25px;
+        font-size: 18px;
+        cursor: pointer;
+        background-color: blue;
+        color: white;
+        border: none;
+        border-radius: 5px;
+    }
+</style>
+</head>
+
+<body>
+<h1>Background Color Changer</h1>
+<p>Click the button to change the background color.</p>
+<p>Single Click = Red | Double Click = Green</p>
+
+<button id="changeBtn">Change Background Color</button>
+
+<script>
+    // Get the button element
+    let btn = document.getElementById("changeBtn");
+
+    // Single click event - Change background to red
+    btn.addEventListener("click", function() {
+        document.body.style.backgroundColor = "red";
+    });
+
+    // Double click event - Change background to green
+    btn.addEventListener("dblclick", function() {
+        document.body.style.backgroundColor = "green";
+    });
+</script>
+
+</body>
+ </html>

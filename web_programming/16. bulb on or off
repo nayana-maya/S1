@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html> 
+<head> 
+<title>Light Bulb ON and OFF</title>
+<style>
+    body {
+        text-align: center;
+        font-family: Arial, sans-serif;
+        margin-top: 50px;
+    }
+
+    img {
+        width: 150px;
+        height: 200px;
+    }
+
+    button {
+        padding: 10px 25px;
+        font-size: 18px;
+        margin: 10px;
+        cursor: pointer;
+    }
+</style>
+</head>
+<body>
+<h1>Light Bulb ON/OFF</h1>
+<img id="bulb" src="16.2 bulb off.jpg" alt="Light Bulb">
+<br><br>
+<button onclick="turnOn()">ON</button>
+<button onclick="turnOff()">OFF</button>
+<script>
+    // Function to turn ON the bulb
+    function turnOn() {
+        document.getElementById("bulb").src = "16.1 bulb on.jpg";
+    }
+
+    // Function to turn OFF the bulb
+    function turnOff() {
+        document.getElementById("bulb").src = "16.2 bulb off.jpg";
+    }
+</script>
+</body> 
+</html>

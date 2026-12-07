@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Registration Form</title>
+</head>
+
+<body style="font-family: Arial, sans-serif; background-color: #f2f6fa; margin: 0; padding: 20px;">
+
+    <div style="max-width: 800px; margin: auto; background-color: white; padding: 30px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.15);">
+
+        <h1 style="text-align: center; color: #1d4e89;">
+            Student Registration Form
+        </h1>
+
+        <form action="#" method="post" enctype="multipart/form-data">
+
+            <!-- Personal Information -->
+            <fieldset style="margin-bottom: 20px; padding: 20px; border: 1px solid #ccc; border-radius: 8px;">
+                <legend style="font-weight: bold; color: #1d4e89;">
+                    Personal Information
+                </legend>
+
+                <label for="fname" style="font-weight: bold;">First Name:</label><br>
+                <input type="text" id="fname" name="fname"
+                    placeholder="Enter first name"
+                    required
+                    style="width: 100%; padding: 10px; margin: 8px 0; box-sizing: border-box;">
+
+                <label for="lname" style="font-weight: bold;">Last Name:</label><br>
+                <input type="text" id="lname" name="lname"
+                    placeholder="Enter last name"
+                    required
+                    style="width: 100%; padding: 10px; margin: 8px 0; box-sizing: border-box;">
+
+                <label for="dob" style="font-weight: bold;">Date of Birth:</label><br>
+                <input type="date" id="dob" name="dob"
+                    required
+                    style="width: 100%; padding: 10px; margin: 8px 0; box-sizing: border-box;">
+
+                <label style="font-weight: bold;">Gender:</label><br>
+
+                <input type="radio" id="male" name="gender" value="Male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+                <br><br>
+            </fieldset>
+
+
+            <!-- Contact Details -->
+            <fieldset style="margin-bottom: 20px; padding: 20px; border: 1px solid #ccc; border-radius: 8px;">
+                <legend style="font-weight: bold; color: #1d4e89;">
+                    Contact Details
+                </legend>
+
+                <label for="email" style="font-weight: bold;">Email Address:</label><br>
+                <input type="email" id="email" name="email"
+                    placeholder="example@email.com"
+                    required
+                    style="width: 100%; padding: 10px; margin: 8px 0; box-sizing: border-box;">
+
+                <label for="phone" style="font-weight: bold;">Mobile Number:</label><br>
+                <input type="tel" id="phone" name="phone"
+                    placeholder="Enter 10 digit mobile number"
+                    pattern="[0-9]{10}"
+                    required
+                    style="width: 100%; padding: 10px; margin: 8px 0; box-sizing: border-box;">
+            </fieldset>
+
+
+            <!-- Address -->
+            <fieldset style="margin-bottom: 20px; padding: 20px; border: 1px solid #ccc; border-radius: 8px;">
+                <legend style="font-weight: bold; color: #1d4e89;">
+                    Address
+                </legend>
+
+                <label for="address" style="font-weight: bold;">Full Address:</label><br>
+                <textarea id="address" name="address"
+                    placeholder="Enter your full address"
+                    required
+                    style="width: 100%; height: 80px; padding: 10px; margin: 8px 0; box-sizing: border-box;"></textarea>
+                    
+               <label for="district" style="font-weight: bold;">District:</label><br>
+
+<select id="district" name="district" required
+    style="width: 100%; padding: 10px; margin: 8px 0;">
+
+    <option value="">-- Select District --</option>
+    <option value="Alappuzha">Alappuzha</option>
+    <option value="Ernakulam">Ernakulam</option>
+    <option value="Idukki">Idukki</option>
+    <option value="Kannur">Kannur</option>
+    <option value="Kasaragod">Kasaragod</option>
+    <option value="Kollam">Kollam</option>
+    <option value="Kottayam">Kottayam</option>
+    <option value="Kozhikode">Kozhikode</option>
+    <option value="Malappuram">Malappuram</option>
+    <option value="Palakkad">Palakkad</option>
+    <option value="Pathanamthitta">Pathanamthitta</option>
+    <option value="Thrissur">Thrissur</option>
+    <option value="Thiruvananthapuram">Thiruvananthapuram</option>
+    <option value="Wayanad">Wayanad</option>
+
+</select>
+
+
+                <label for="state" style="font-weight: bold;">State:</label><br>
+                <select id="state" name="state" required
+                    style="width: 100%; padding: 10px; margin: 8px 0;">
+                    <option value="">-- Select State --</option>
+                    <option>Kerala</option>
+                    <option>Tamil Nadu</option>
+                    <option>Karnataka</option>
+                    <option>Andhra Pradesh</option>
+                    <option>Telangana</option>
+                    <option>Maharashtra</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="pincode" style="font-weight: bold;">PIN Code:</label><br>
+                <input type="text" id="pincode" name="pincode"
+                    placeholder="6-digit PIN code"
+                    pattern="[0-9]{6}"
+                    required
+                    style="width: 100%; padding: 10px; margin: 8px 0; box-sizing: border-box;">
+            </fieldset>
+
+
+            <!-- Academic Qualifications -->
+            <fieldset style="margin-bottom: 20px; padding: 20px; border: 1px solid #ccc; border-radius: 8px;">
+                <legend style="font-weight: bold; color: #1d4e89;">
+                    Academic Qualifications
+                </legend>
+
+                <label for="qualification" style="font-weight: bold;">
+                    Highest Qualification:
+                </label><br>
+
+                <select id="qualification" name="qualification" required
+                    style="width: 100%; padding: 10px; margin: 8px 0;">
+                    <option value="">-- Select Qualification --</option>
+                    <option>SSLC / 10th</option>
+                    <option>Higher Secondary / 12th</option>
+                    <option>Diploma</option>
+                    <option>Degree</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="school" style="font-weight: bold;">
+                    School / College Name:
+                </label><br>
+
+                <input type="text" id="school" name="school"
+                    placeholder="Enter institution name"
+                    required
+                    style="width: 100%; padding: 10px; margin: 8px 0; box-sizing: border-box;">
+
+                <label for="percentage" style="font-weight: bold;">
+                    Percentage / CGPA:
+                </label><br>
+
+                <input type="number" id="percentage" name="percentage"
+                    min="0" max="100" step="0.01"
+                    placeholder="Enter percentage"
+                    style="width: 100%; padding: 10px; margin: 8px 0; box-sizing: border-box;">
+
+                <label for="year" style="font-weight: bold;">
+                    Year of Passing:
+                </label><br>
+
+                <input type="number" id="year" name="year"
+                    min="1950" max="2100"
+                    placeholder="Enter passing year"
+                    style="width: 100%; padding: 10px; margin: 8px 0; box-sizing: border-box;">
+            </fieldset>
+
+
+            <!-- Course Selection -->
+            <fieldset style="margin-bottom: 20px; padding: 20px; border: 1px solid #ccc; border-radius: 8px;">
+                <legend style="font-weight: bold; color: #1d4e89;">
+                    Course Selection
+                </legend>
+
+                <label for="course" style="font-weight: bold;">Select Course:</label><br>
+
+                <select id="course" name="course" required
+                    style="width: 100%; padding: 10px; margin: 8px 0;">
+                    <option value="">-- Select Course --</option>
+                    <option>BCA</option>
+                    <option>B.Sc Computer Science</option>
+                    <option>B.Com</option>
+                    <option>BA English</option>
+                    <option>BBA</option>
+                    <option>MCA</option>
+                    <option>M.Com</option>
+                </select>
+
+                <label for="mode" style="font-weight: bold;">Mode of Study:</label><br>
+
+                <select id="mode" name="mode" required
+                    style="width: 100%; padding: 10px; margin: 8px 0;">
+                    <option value="">-- Select Mode --</option>
+                    <option>Regular</option>
+                    <option>Distance</option>
+                    <option>Online</option>
+                </select>
+            </fieldset>
+
+
+            <!-- Account Details -->
+            <fieldset style="margin-bottom: 20px; padding: 20px; border: 1px solid #ccc; border-radius: 8px;">
+                <legend style="font-weight: bold; color: #1d4e89;">
+                    Account Details
+                </legend>
+
+                <label for="username" style="font-weight: bold;">Username:</label><br>
+
+                <input type="text" id="username" name="username"
+                    placeholder="Create a username"
+                    required
+                    style="width: 100%; padding: 10px; margin: 8px 0; box-sizing: border-box;">
+
+                <label for="password" style="font-weight: bold;">Password:</label><br>
+
+                <input type="password" id="password" name="password"
+                    placeholder="Create a password"
+                    minlength="8"
+                    required
+                    style="width: 100%; padding: 10px; margin: 8px 0; box-sizing: border-box;">
+
+                <label for="confirm_password" style="font-weight: bold;">
+                    Confirm Password:
+                </label><br>
+
+                <input type="password" id="confirm_password"
+                    name="confirm_password"
+                    placeholder="Re-enter password"
+                    minlength="8"
+                    required
+                    style="width: 100%; padding: 10px; margin: 8px 0; box-sizing: border-box;">
+            </fieldset>
+
+
+            <!-- Documents -->
+            <fieldset style="margin-bottom: 20px; padding: 20px; border: 1px solid #ccc; border-radius: 8px;">
+                <legend style="font-weight: bold; color: #1d4e89;">
+                    Documents
+                </legend>
+
+                <label for="photo" style="font-weight: bold;">
+                    Upload Passport Size Photo:
+                </label><br>
+
+                <input type="file" id="photo" name="photo"
+                    accept="image/*"
+                    required
+                    style="width: 100%; padding: 10px; margin: 8px 0;">
+
+                <label for="certificate" style="font-weight: bold;">
+                    Upload Transfer Certificate:
+                </label><br>
+
+                <input type="file" id="certificate" name="certificate"
+                    accept=".pdf,.jpg,.jpeg,.png"
+                    style="width: 100%; padding: 10px; margin: 8px 0;">
+
+                <label for="tcdate" style="font-weight: bold;">
+                    Date of Transfer Certificate:
+                </label><br>
+
+                <input type="date" id="tcdate" name="tcdate"
+                    style="width: 100%; padding: 10px; margin: 8px 0; box-sizing: border-box;">
+            </fieldset>
+
+
+            <!-- Declaration -->
+            <fieldset style="margin-bottom: 20px; padding: 20px; border: 1px solid #ccc; border-radius: 8px;">
+                <legend style="font-weight: bold; color: #1d4e89;">
+                    Declaration
+                </legend>
+
+                <input type="checkbox" id="declaration"
+                    name="declaration"
+                    required>
+
+                <label for="declaration">
+                    I declare that the information provided above is
+                    true and correct to the best of my knowledge.
+                </label>
+            </fieldset>
+
+
+            <!-- Buttons -->
+            <div style="text-align: center; margin-top: 20px;">
+
+                <button type="submit"
+                    style="background-color: #1d4e89; color: white; border: none; padding: 12px 25px; margin: 5px; border-radius: 5px; font-size: 16px; cursor: pointer;">
+                    Submit Registration
+                </button>
+
+                <button type="button"
+                    onclick="alert('Your registration request has been recorded.')"
+                    style="background-color: #28a745; color: white; border: none; padding: 12px 25px; margin: 5px; border-radius: 5px; font-size: 16px; cursor: pointer;">
+                    Request Form
+                </button>
+
+                <button type="reset"
+                    style="background-color: #dc3545; color: white; border: none; padding: 12px 25px; margin: 5px; border-radius: 5px; font-size: 16px; cursor: pointer;">
+                    Reset Form
+                </button>
+
+            </div>
+
+        </form>
+    </div>
+
+</body>
+</html>
+

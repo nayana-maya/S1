@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head> 
+<title>Form Validation</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: lightblue;
+        text-align: center;
+    }
+
+    .container {
+        background-color: white;
+        width: 350px;
+        margin: 80px auto;
+        padding: 25px;
+        border-radius: 10px;
+    }
+
+    input {
+        width: 90%;
+        padding: 10px;
+        margin: 10px;
+        box-sizing: border-box;
+    }
+
+    button {
+        background-color: green;
+        color: white;
+        padding: 10px 25px;
+        border: none;
+        cursor: pointer;
+    }
+
+    #message {
+        color: red;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <h2>Registration Form</h2>
+    <form onsubmit="return validateForm()">
+        <input type="text" id="name" placeholder="Enter Name">
+        <input type="text" id="mobile" placeholder="Enter Mobile Number">
+        <input type="text" id="email" placeholder="Enter Email">
+        <br><br>
+        <button type="submit">Submit</button>
+        <p id="message"></p>
+    </form>
+</div>
+
+<script>
+    function validateForm() {
+
+        let name = document.getElementById("name").value.trim();
+        let mobile = document.getElementById("mobile").value.trim();
+        let email = document.getElementById("email").value.trim();
+
+        let message = document.getElementById("message");
+        // Name validation
+        if (name == "") {
+            message.innerHTML = "Please enter your name";
+            return false;
+        }
+
+        // Mobile number validation
+        let mobilePattern = /^[0-9]{10}$/;
+
+        if (!mobilePattern.test(mobile)) {
+            message.innerHTML = "Enter a valid 10-digit mobile number";
+            return false;
+        }
+        
+        // Email validation
+        let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!emailPattern.test(email)) {
+            message.innerHTML = "Please enter a valid email address";
+            return false;
+        }
+
+        // Success message
+        message.style.color = "green";
+        message.innerHTML = "Form submitted successfully!";
+        return false;
+    }
+</script>
+</body>
+ </html>

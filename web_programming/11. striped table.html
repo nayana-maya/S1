@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> Striped table </title>
+    <style>
+        /* a, e, f - Select table by ID, collapse borders, set width and font */
+        #myTable {
+            width: 80%;
+            font-family: Arial, sans-serif;
+            border-collapse: collapse;
+        }
+
+        /* b - Style table header */
+        #myTable th {
+            padding: 12px;
+            text-align: left;
+            background-color: #4CAF50;
+            color: white;
+            border: 1px solid #333;
+        }
+
+        /* c, d - Style table data cells and borders */
+        #myTable td {
+            padding: 10px;
+            border: 1px solid #333;
+        }
+
+        /* h - Alternative background for even-numbered rows */
+        #myTable tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        /* g - Highlight rows when mouse hovers */
+        #myTable tr:hover {
+            background-color: #ddd;
+        }
+    </style>
+</head>
+
+<body>
+
+    <table id="myTable">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>City</th>
+        </tr>
+        <tr>
+            <td>Rahul</td>
+            <td>20</td>
+            <td>Kochi</td>
+        </tr>
+        <tr>
+            <td>Arun</td>
+            <td>22</td>
+            <td>Kozhikode</td>
+        </tr>
+        <tr>
+            <td>Meera</td>
+            <td>20</td>
+            <td>Kollam</td>
+        </tr>
+    </table>
+
+</body>
+</html>
+

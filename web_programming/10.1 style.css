@@ -1,0 +1,45 @@
+/* Universal Selector */
+* {
+    font-family: Arial, sans-serif;
+}
+
+/* Element Selector */
+p.element-selector {
+    color: darkblue;
+    background-color: lightblue;
+    padding: 15px;
+    margin: 10px;
+}
+
+/* ID Selector */
+#id-selector {
+    color: darkred;
+    background-color: lightcoral;
+    padding: 15px;
+    margin: 10px;
+}
+
+/* Class Selector */
+.class-selector {
+    color: darkgreen;
+    background-color: lightgreen;
+    padding: 15px;
+    margin: 10px;
+}
+
+/* Group Selector */
+h1, p.group-selector {
+    color: purple;
+    background-color: lavender;
+    padding: 15px;
+    margin: 10px;
+}
+
+/* Universal selector with a specific paragraph */
+p.universal-selector {
+    color: darkorange;
+    background-color: peachpuff;
+    padding: 15px;
+    margin: 10px;
+}
+
